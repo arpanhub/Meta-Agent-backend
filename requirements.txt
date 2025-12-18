@@ -1,0 +1,14 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+httpx==0.25.2
+python-dotenv==1.0.0
+pydantic==2.5.0
+asyncpg==0.29.0
+cryptography==41.0.7
+PyJWT==2.9.0
+# Google ADK for agent runtime
+google-adk>=0.1.0
+# LiteLLM for model abstraction
+litellm>=1.0.0
+# AG-UI for frontend integration
+ag-ui-adk>=0.4.0
